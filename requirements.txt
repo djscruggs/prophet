@@ -1,0 +1,6 @@
+# Basic requirements for the Vocabulary Builder CLI
+# Additional dependencies will be added as needed for TUI, web scraping, etc.
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
